@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:29:59.125081+00:00",
+  "generated_at": "2027-01-01T20:49:25.851471+00:00",
   "description": "Official filings, exchange pages, calendars and clearly labeled unverified news — research leads only.",
   "active_sources": [
     "Euronext",
@@ -85,14 +85,14 @@
       "type": "news",
       "region": "JP",
       "status": "ok",
-      "count": 2
+      "count": 3
     },
     {
       "name": "أخبار كوريا الجنوبية",
       "type": "news",
       "region": "KR",
       "status": "ok",
-      "count": 5
+      "count": 6
     },
     {
       "name": "أخبار كندا",
@@ -113,7 +113,7 @@
       "type": "news",
       "region": "SG",
       "status": "ok",
-      "count": 9
+      "count": 8
     },
     {
       "name": "أخبار البرازيل",
@@ -145,7 +145,7 @@
       "source_url": "https://live.euronext.com/en/products/equities/ipos",
       "confidence": "official",
       "note": "اكتتاب قادم بحسب صفحة Euronext الرسمية؛ الموعد قابل للتعديل.",
-      "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-30T23:40:09.973391+00:00"
     },
     {
@@ -155,7 +155,7 @@
       "type": "news",
       "status": "reported",
       "filing_type": "",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "date_label": null,
       "exchange": "",
       "region": "IN",
@@ -168,8 +168,31 @@
       "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRXA0eV9WS2VIdThJenhmX09KdXlPRk5yZzI1MkwzVVd2dllzclpaaGpHeFd5VDJiXzlNVWx3WUpYT0g2SkF0VG4tNlRBRjFpbzIwVU1yc3pnU1k4UmpaNlRnLVZXVHRQYXZvaFdoMWpEN3ViR2xFa01VdWZTdmJjUU9TdFRFeV9xNEE?oc=5",
       "confidence": "news",
       "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-31T20:29:59.125081+00:00"
+    },
+    {
+      "key": "news:9119e583f67126fc",
+      "name": "Hong Kong private jet hub rebounds to pre-COVID levels as IPO boom draws wealthy dealmakers - Fortune",
+      "symbol": "",
+      "type": "news",
+      "status": "reported",
+      "filing_type": "",
+      "date": "2027-01-01",
+      "date_label": null,
+      "exchange": "",
+      "region": "HK",
+      "region_label": "هونغ كونغ",
+      "price": null,
+      "price_range": "",
+      "currency": "",
+      "shares": null,
+      "source": "Fortune",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTnQ5WnE0b2hFOFpxWjhVWVBRTElCYzJteTk1ZVNpUGV1UEttZU13RS1PU1FiN05FaVdiZUk0S2VydUVnUF8wSlBNR0M4Z2psQm5GdlYwR2VGdmZFZ2FwM3dSdTdvbjJfUUtNeVItb280dHJQcGtfbFB0LWswQUZRM3pFeGpqU29SWkt4eFBHMkU?oc=5",
+      "confidence": "news",
+      "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
+      "first_seen_at": "2027-01-01T20:49:25.851471+00:00"
     },
     {
       "key": "news:305967ec6a614ba2",
@@ -214,7 +237,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOVJuQ3BYUGpTTUVDOTB5bkxDSkF5VjhsMjNCazFNS1FWeDNKaHBTTnI2UVFtbVQ0TXB5dlVjYVowQUxXN0lSeFFTcDlYLS1YUzZpemwtdmd3eEdTM1FUbFcxWndCSnIwTjBma3paNWhsRVRScEZ3UGQ5b09SOGFjVUZoQWd3VnpUd3M0eE03U19maUZYYmhGdWNWRWJNUlp2eGlhbTd6SEh1OE85VUVLVUJjcEhDblZPRHRR?oc=5",
       "confidence": "news",
       "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-31T20:29:59.125081+00:00"
     },
     {
@@ -237,7 +260,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTFlfT281N0xoNExCQ0VyeTFpSnE1VVExSC1UMHp2ZkpGUnZyS0xDbDduNzFzVEgyWjNKazNNNWRIa3otTjdZQ1U3VEVHWlcySHVCTVJKYVB3TnFwbko2bmFhc1ljVUQxQ2wyRkxFcjlvbVlIU2JRUnBud0oxd3plOFhSdmRmN3g3eGRaX252RGh6dw?oc=5",
       "confidence": "news",
       "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-31T20:29:59.125081+00:00"
     },
     {
@@ -283,7 +306,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zQnNQY3pKdkxjMm1PdDdsUWltWUFsY1hoeGdVaWU0cmx4M1BBX0tzdWR4WVpjcmJYTGZUOUhnUk1LOV95Y3EzYkhWWlFKcDZVYUhtMGJ6Z2xCVHRVRGFodWRHdTdUUQ?oc=5",
       "confidence": "news",
       "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-31T20:29:59.125081+00:00"
     },
     {
@@ -306,7 +329,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lRV9aaDJFUm5YZFFId0RydnpHZUZBZDRQbWlBTnJ0UkRmTEFhRFJoV05DZDk5TVZBVUNFVXVlY01zVnc4WFN2M3FucHEtMXNReGFCWnBOeWJGd04yNlJfQUxXZEVfSkowS0UxRVh3?oc=5",
       "confidence": "news",
       "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-31T20:29:59.125081+00:00"
     },
     {
@@ -329,7 +352,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNanRrNnhQX1BuNHpES181dFhsRzlrU0Q0Y3lUdkpIOGl2WVd1d0MzX1JPY2pxTk1QTmkyR1owOXBDenktUm1IQnN3SmdwV1J3UzllT21QWDNCeXF2TVlMZjFHX0ZxRTMyMnZaQlpoVXh2cFdSUWNjc1FzZkRCNEJlNExtM3ZKV3F0OVRodmVZbEJuTF9UeW5STDhwZw?oc=5",
       "confidence": "news",
       "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-31T20:29:59.125081+00:00"
     },
     {
@@ -352,7 +375,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaFprTTZic2ZVRm9ZWG1sRGFYRThtZUFDVkk3aGZXbHNOcENDQkQ0ejVDYnI3ZmhmaFFpelFSN0cyX0ZxVUpaU09jR2NkSS1sN3NOb1Vxc3V2U0JOQzRlWVVHZXpEMlUxRmIyMVBuZjI4ZkpCNzFEbExCcHF6VVREWi1BWXhmS2JVZEF5dTYtOWN1NFpoeHJ2N1ZYOUlndTJyUWpYam5mZUpxaXlFaDVUM2V2bmJiZk1KZWh2aV9IcU9pSDYxMEFPSHNfRXhwTkZDQzFqQnQyczE?oc=5",
       "confidence": "news",
       "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-31T20:29:59.125081+00:00"
     },
     {
@@ -375,7 +398,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qalZaaTk0UUxUNFJ3RmNuaXJYWVN6SkFSV1paNllkTzBfWGtCeHc3UmxSd19MandEejZISFlzUXlsdU5QWExER2h2eTdieUdCOVRPQ1p4NXhxZHM5ZDJPbU9n?oc=5",
       "confidence": "news",
       "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-30T23:40:09.973391+00:00"
     },
     {
@@ -398,7 +421,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOR1lLWUdsRk13YTMzYjFDa0IwVWpMYjhlLXhIX0kyNGRWa3NIT3ZXTUVRUGZocGdadl80d1I0c0syanBqYk1zMzdSb2sxLWl1NXVuVjEwbWhfNEZzY3J6dDVoSjhjb2dNWDR6SU5lcEJqYTdMOVhvc1B2dTUteXBiYUpFd3c2Qk5FMGNuWFdnSExsU00?oc=5",
       "confidence": "news",
       "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-30T23:40:09.973391+00:00"
     },
     {
@@ -418,10 +441,10 @@
       "currency": "",
       "shares": null,
       "source": "Gasgoo",
-      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZFBhNmVTMnY0Uk5RSHJCdGdkbDVtX1NoWWRST3dwUUg3c1dtdGhQWFB5N3paMkhzdEVudEhMN1A5enBVMkhkWkF2Y2hUUVRpUmdhTE80VkJyZ3I3WHJDRlVIdnZkYzE2R0pHa1V4WGtHSW5hQVBTbExSRUJBSDBZd1Y4NkRlY2xhOHdiY1RERUs4aEhXbzUwcnA0MWtTN3kzejhiNjNqLWpxRDd0?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQazRZT3EwUGJaNkFQeE8zUkJjM09XLURDbW9RS21ZVDhxVEdzaGgyc0JCY3gzTmQzQ2REdU0yZ0ljV0JrYTVWUGlOVXZYZlJlRXd2TGcyVWxJSzljVHktWDZEdkRfN0V4NTgxajc5VWFwOGpUS3R5Z183MDdrc1pVbFJlbXI1UUFWejFBd0c1c2otVjFFc2ZVVlN4NlhnSDc1NFpieDZqYXRFYlU3blE?oc=5",
       "confidence": "news",
       "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-30T23:40:09.973391+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-30T23:40:09.973391+00:00"
     },
     {
@@ -490,7 +513,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NaFF5WEtaRi11SzAwR01TWjhwTWVvWE81TTFGYU9LV0JndjZXeEJkMlBkdW1NUUUxMmhTNWJNYlJSNzBzZWtidENNZkRRVjdwRGhITnZ6VEM2TklQRnA5LV9xZ2RrazB3Q180Tm95djFFWVpyUUE?oc=5",
       "confidence": "news",
       "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-30T23:40:09.973391+00:00"
     },
     {
@@ -513,7 +536,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdkVESkxOaFFOMk8xaTdURVVYT3lISlJwVHJTZzliT0dLdTZvZklmcTE2UjhPdUFHaWxCRnRMVzVWMkpvREVPR2ZSMXl1VzBSUkZsRzBCLXNQWjVleDVYcHhocmZpZEZzZjRqbWpiVVdnVHFaaFpxS3pYZEswSUhhNEhVMk1EaVRtckNpallTTDNGLXU1Y2c?oc=5",
       "confidence": "news",
       "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-30T23:40:09.973391+00:00"
     },
     {
@@ -536,7 +559,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVFZzZ1ZfVS1sTnNqN3RSSDlPQWIyVzgxMzk3RTd4aUN1WlgwYmw3eVN1Z1gxWVRLRzcwdVNhdEQ4SU5RTFFISUdvdVpBZ2hDQlhycnpacFJhNUJ2cWxVZnVsUHZOOEdvaUdRc0ZHaTlWakE1WjRhQWhwcHoyM1VlbUw5N3k3amJnNnFkQlRWZFlsZXFvRXc?oc=5",
       "confidence": "news",
       "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-30T23:40:09.973391+00:00"
     },
     {
@@ -559,7 +582,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObTBLQTZ5NDZiUHFWM1hxRDRhWVdJNXVGQjR2WXhlV0NvRzlIOWl4c3c4SnU1enlRbHIzZ0JITHpCc2UyN05QLV9sRWtsQVRxYm44T0lHSzVXQVNSSGdUeERYVXd6MG13Q1FJZHZZaU9BU0RBMjlucWtUcVRFQjAtb18yS2dEVzB3ZGtlY0xqZ3lVeGFFQ2dBUlFqenZ0OGRMY3BnXw?oc=5",
       "confidence": "news",
       "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-30T23:40:09.973391+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-30T23:40:09.973391+00:00"
     },
     {
@@ -582,7 +605,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQalg4UTA3Q29rWEYxWk1zdktiZGZXSGpoNWc1QzlqVWQ1SWxLSTFaZk1GWUF1OEVsbC1Cc2FYWncwQjhQYWtONDBxd3VFbnNXYlVHOVNmVDkwazY4SnFBb3JieGtiNUJSUDJRWVhRZ2kyWkEzNFJpRjJKSV9ZdUU3STVPWFdDcWd6VWUwOFhwV0NTTzFLYTFQcmhjeXE0LTMxdGczODFEUTJOUVUzUVE?oc=5",
       "confidence": "news",
       "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-30T23:40:09.973391+00:00"
     },
     {
@@ -605,7 +628,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNMFljN0YzMmx5blo2a3Bhd2RTMTdDdkk5NHJ5Tnl4VmxDWFZ4ZG12N0lHcFVwOUxfSkhnWFFWNl8zb1dvbkxyOF9BTnFabWpJdWJQZmlEZnNxXzhFdVpKaVotU2NpUm1iM2oybFJkRzlYVjhsbU02WEp1cEhkaHdkOTExc1BfT0pqM2p3WXpVcHVTWTdONGU1aDFEOTR0WExoQ0ZiZ0R1eGxZcEJEa1Mtc1gzdUdDV29WWHR1aGZvQXlOR3FtdlQzdzlNajFPc3NhWHRoalpwWVNzTWdhOGJwTzF1Qzh0QVJtYzNBUUZvZkU3VVktYTZiRzRJMHRwVjA0cVdIQ3FPTmUxRDljZk56UVI2MmtxaDlaMXJiWUdDa9IBpwJBVV95cUxOX1hpNnYxeWoxZlpQVEhzUDdpNFVraHFxZkN0RmtVWDltOHFDN3p3UHBrbXRENVhoUTBGdFVnVm16S25lSk1JSG4tTGJwVk5hSXgzbDdidXA2X",
       "confidence": "news",
       "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-31T20:29:59.125081+00:00"
     },
     {
@@ -628,7 +651,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY1E0T1BvdzFXQkRUVTFnYmwxZFJ1MlpjYlVYeHh4elJtX3dCbTdLUnBMTTdGcklkdENUSmZ0eVRSYkdyZTBidnAtbHdqV1N4V3loWEJPODlPRGl3VDFHRlZGU3hkSHBZVkVpdmVzUDVSQXVsRFJuWDZzeEFsNGpCS3ZSeUJ0ajJWYVdYSlp1UElBSHpBd20tMXFuZFl2N19IS1czZVBVcEVqU0I3VUd3?oc=5",
       "confidence": "news",
       "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-31T20:29:59.125081+00:00"
     },
     {
@@ -651,7 +674,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObTQxOEdXdXA4LUR0R0VYdWh1SUxLSDAzYXZpWllTN0phUHh3VTM5bmFMdkNIOEx2RFBudi1zLV8yWUZwWURBbGVFeXRRTWtLcmoyLThOT3ZVR2ptWHluNkNIYVZRT0xwenllS2ZMcU5LVWFYS0VSLWltcFZDTVl0dVJBUHQ4LWFYa0lQWUFkX0dtQmZDTmJaa21jd25pMW5aTDE3dzNhZXpocXdadDNWRQ?oc=5",
       "confidence": "news",
       "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-31T20:29:59.125081+00:00"
     },
     {
@@ -674,8 +697,31 @@
       "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeFBYWVNCc1d3TFI4ME1fWU55V25TdVdtbmJPVjB3N1FQMHYzMm94UDNIcHE0ODRkcVVIM3N3TV9MaTE3ZzR4alpidzJJTGtHX01zNk1OQWFJdTdVMGFHM0paMW1YeHR4QTZKMDlRcGNtdjRYTGt5VWFRV3NZUE50T0M0S3VTakc5VldjVDlsc1dja0lLVml1UDFUVWtncnVteE5EeUdyVFM3TVBreVE?oc=5",
       "confidence": "news",
       "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-31T20:29:59.125081+00:00"
+    },
+    {
+      "key": "news:c000d36babb96638",
+      "name": "Indias IPO market raises record Rs 1.97 lakh crore in 2026 as investor participation broadens - The Tribune",
+      "symbol": "",
+      "type": "news",
+      "status": "reported",
+      "filing_type": "",
+      "date": "2026-12-30",
+      "date_label": null,
+      "exchange": "",
+      "region": "IN",
+      "region_label": "الهند",
+      "price": null,
+      "price_range": "",
+      "currency": "",
+      "shares": null,
+      "source": "The Tribune",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORlRFcnJFX0NLWUxWajFyZ2ZFdXZWRDdXd2poMVl2UXdrakp4U1ZMNk5xUWpqdkZmU0xobXZ6Ti1GX2NZZkNPVm9WQV91NDMzOUlJU1BNLTdHLWhzcmFNTndfdWhHOTQxWkRTOEJncDJ6MEtJOUVJYm5FVmtVQTBCd0dTc2RGazV5Vk5NenZiSGs5RElvVnVQaTRIMHk0dGpPU2V4VndHRlhpUEd1bGFIYkpabG83NEl5QTlZemhwbk50NTkxRERHOGZIZlpRV0dEZ29v0gHXAUFVX3lxTE1CcjhMR2dyQ1p4ZGlKLW9PU0thRzZPMUxkTG9iM3AteGhYTXRTLUxuMHVVZDcwUkJqeXI1d20xa3M5QWk5dnF3ekktSVZIcUI3ODMzNlVvQzAxWUFENkV3ZzVfclVrM0NjcGFwS3hiWjB5b2dzWXlfYlVoSm12SXcxTUhjMENYZUt6NklHN0I0WjktZDVFQkVLRU1JTnJ2MjlGYkQ2X",
+      "confidence": "news",
+      "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
+      "first_seen_at": "2027-01-01T20:49:25.851471+00:00"
     },
     {
       "key": "news:acabb455ec1b3187",
@@ -697,7 +743,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNajJqbEtaRDZQRkpaWUMxLTZlVDdhVTdFOTlrSnBiSmNaaTFuelNuMmNjdklrcmVveTJ2MnJCUlRSNHNFcEs1Tm1RV0lHNDJsdW5EcndqQU1vb2JUZW01ek9pSnh4czYweUs3UHBReWN1ZWwzZzVPOWZlQl84U3F6ZWpZWUd1UzZuTnlKYXliUFA5c19LdlBlWjlpUmxlMTBjZndiSmtTZGVtZlA5c2ZUNlV6TXZaLThhQklpMWVILUZnRWZrbTg3SdIByAFBVV95cUxNajJqbEtaRDZQRkpaWUMxLTZlVDdhVTdFOTlrSnBiSmNaaTFuelNuMmNjdklrcmVveTJ2MnJCUlRSNHNFcEs1Tm1RV0lHNDJsdW5EcndqQU1vb2JUZW01ek9pSnh4czYweUs3UHBReWN1ZWwzZzVPOWZlQl84U3F6ZWpZWUd1UzZuTnlKYXliUFA5c19LdlBlWjlpUmxlMTBjZndiSmtTZGVtZlA5c2ZUN",
       "confidence": "news",
       "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-29T20:44:44.737069+00:00"
     },
     {
@@ -720,7 +766,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNZU5zdTZ0M1RTd0h6N2czdWp1WDU5c2otZ0pKTkE1NERGQlpFRnZFcV9DWnZjcy1CZVI2TDluRmY5c0RIWkk1QnBYU0pnTjlQM3BHNndEQU5majU3TWlJMm55UDE0X3JZa29LdXZ2UWZMZ09W?oc=5",
       "confidence": "news",
       "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-29T20:44:44.737069+00:00"
     },
     {
@@ -743,7 +789,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZl90NTdVVEdfTmxRMWQ5aEdlcU5VbjNTZGRDYzlsclJJemo1c3VpTlJLT1lTa2xfZzFjTWhtUFQzLXd6SWk3SUJtQ211dDRlYjQtc19HYzdQRjhfc1QxX3diNGRIdzk1YjdMb0lJYm02Q1dyeXhxeWhvei1aTXdUatIBlAFBVV95cUxNMWxFdjRIc21uWkNzOEtnbkZxNm9LbkVXRzFoUC1uLTBNcTRYMXIzUFYtdjFkc0lqTzVsd3ZJUDFVOHpJc195WUJVVl82bHVwX25kRnRIQUtMY3AwSzJkUkVkN3dvX2JGYmw3MDA3M2VqMExGLWttTFRKb1VSNjdJNExNcVRVUUkySTZJUE01SlRzQ3R1?oc=5",
       "confidence": "news",
       "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-29T20:44:44.737069+00:00"
     },
     {
@@ -766,7 +812,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GRFY2UkZBMlI3WldvQ3hkN1NxTVltV0hvd3JDMGhtaDhJVlE2ZGZPRm0tYjRhYjVMRlhPU2g4TkMyN2xDMFlwLWpIUU5TblJaVUF2VGljNTZoQnpNZTAxX3dwWUMzSHRjNUxSVlZYY2J6QzRQRGc?oc=5",
       "confidence": "news",
       "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-29T20:44:44.737069+00:00"
     },
     {
@@ -812,7 +858,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sVFhUaldHZG9IYnQyVVVXLWlLeGZoeWdqMGVmdnV2R2NxRGZHZ0lxaWhUTUpWa21FZk14RnlxXzdZQU13QjlDT1IwbnhQbDFvOXU4WGFrdXY3dVVDYUloR0dldVhwZUplenpHaE5qSlJ6WDhFV0E?oc=5",
       "confidence": "news",
       "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-30T23:40:09.973391+00:00"
     },
     {
@@ -839,6 +885,75 @@
       "first_seen_at": "2026-12-31T20:29:59.125081+00:00"
     },
     {
+      "key": "news:6c0e9c944d69ae10",
+      "name": "NSE IPO - What is NSE IPO and Why NSE is Listing? - ICICI Direct",
+      "symbol": "",
+      "type": "news",
+      "status": "reported",
+      "filing_type": "",
+      "date": "2026-12-29",
+      "date_label": null,
+      "exchange": "",
+      "region": "IN",
+      "region_label": "الهند",
+      "price": null,
+      "price_range": "",
+      "currency": "",
+      "shares": null,
+      "source": "ICICI Direct",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPalUxbHJQVE1iQzlDUGhvLW9ZMHBLTlBISk5kODhEUnJ2STRGTjNEWjlZendfWS1WTUN3aDYxRUJSLUtIZzFjR0lsdjFWNU56SXl2U1pwTG1KSG1EUFpCb0kyaHZ4VDg3LXY1UWQ2d3M5Y3E0TlJGeU94V2t4ck9iZWVDakMxaWVOd2p3?oc=5",
+      "confidence": "news",
+      "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
+      "first_seen_at": "2027-01-01T20:49:25.851471+00:00"
+    },
+    {
+      "key": "news:6250ab25403d956e",
+      "name": "Carlsberg India IPO Subscribed 4.45x On Final Bidding Day - TradingView",
+      "symbol": "",
+      "type": "news",
+      "status": "reported",
+      "filing_type": "",
+      "date": "2026-12-29",
+      "date_label": null,
+      "exchange": "",
+      "region": "IN",
+      "region_label": "الهند",
+      "price": null,
+      "price_range": "",
+      "currency": "",
+      "shares": null,
+      "source": "TradingView",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOWk3bjAwYW5xcGpONTVxd0NXcXdtUGNXcG9pY0ZoUlpEamtUNGxhOGk0YVc0SWY1S3lCa1h4Szk3UVhtc2VxclhadjJPYzRKQjlMVXUtbWtaMkFGb2x1WV8walNwU01XZXJVOWd4VDhBSFdVNHlnd0RjVlFIUWI1YTk4c05GQkt3VDdvbVFpN09uXzU1dUhxSzlKUVJXaWxCRVprLUJPNWlsUS1lcGRfUXFVbGw?oc=5",
+      "confidence": "news",
+      "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
+      "first_seen_at": "2027-01-01T20:49:25.851471+00:00"
+    },
+    {
+      "key": "news:753627dd0d5c6be9",
+      "name": "IPO market struggles despite KOSPI's 9,000-point milestone… Recovery expected next year as major listings return - 머니투데이",
+      "symbol": "",
+      "type": "news",
+      "status": "reported",
+      "filing_type": "",
+      "date": "2026-12-29",
+      "date_label": null,
+      "exchange": "",
+      "region": "KR",
+      "region_label": "كوريا الجنوبية",
+      "price": null,
+      "price_range": "",
+      "currency": "",
+      "shares": null,
+      "source": "머니투데이",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Lc3ZMRlJxS3pHWElMdUZXU3NNYjRZbzlxX1I3cXh3b00wT2RGWTQtSlY2ZE9DSGV2bGNvVzdkS0FPV2lpTU5aYWxqVFlvdW1QdmV3TjdoNUlSaWNhY0REV0xUa1BZSi1PLUt0VA?oc=5",
+      "confidence": "news",
+      "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
+      "first_seen_at": "2027-01-01T20:49:25.851471+00:00"
+    },
+    {
       "key": "news:559cf671081a6b16",
       "name": "India’s IPO market scales a record peak as 2027 pipeline swells - rajasthan.economictimes.indiatimes.com",
       "symbol": "",
@@ -858,7 +973,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeUdPbVZwc2FoMGtxZ2dlTURQLVVOcm9qZW94elVOdTBJNzM3eVdEalZaZzI1NlFfSFZ6ZXMxN1Y2Q3ZwQWcwV21hRmxFSDd2OXJJTUJoaWtZRDRxY2tlaDNubXEwM01IRjFBa0FmSEdrcXFKVEdBRlN0bUpLS1RwTTZacE8tbkRJaE5rVnp5aEtuV2JXRjNhb21RRE9CMXluVWhsUkd0Y21VYTJTb2xmLVFtY3pVOEVSZVZvQnBfQXdkOGpuWDZlbkpNdW5GNDNpMTdhYmZZZ3HSAd4BQVVfeXFMTnZ0VFFoTm1maHpzYmNLaFBHS1lTLWs5TW1tZmhPdVJuTHg2Rm1IcDdhbzhHd1FuTFN4cTluZVFKOGdIX1c1VERIODNCbFFPQzFjdXF5UEZRYk5HbEJsVUZBcVNHaWJxTkFZSzBJU01keVB4R09tMDRTb0gzbEVGb1NmblVudkRjRXdvVndOcU5kZEpRTGFPbGtxX1NNcDQ4U",
       "confidence": "news",
       "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-28T23:19:13.404259+00:00"
     },
     {
@@ -927,7 +1042,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYTNncUI3eXE3YzQwS2xxRTF2N2FobW12NVVWNElQaHdfNS1UdEZIZ0dGUFF0WVBoMWh6ZGNuN0k5WnRPN3F0OXh2VWhpQU9NRE9qOVExa3lYZDVhOHJpb3p2Q3BueDFrU0toWFFTaGZHWlNrMVhjM1Z5bXIxR25CUHEzbHBDMXpSeHo2N2hSei00dw?oc=5",
       "confidence": "news",
       "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-28T23:19:13.404259+00:00"
     },
     {
@@ -950,7 +1065,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOGNzbTB0ZHVDTlpoTjU2OVkwalVCTGZiR1N6NlhxVVdQMjJmYi1JcVN0ZU9lcFVYNjAtVkQ3UkJ0cThjMklMZWg1QW5tYmhHRmM0dXBWTERmVHZ3bXZBSUN6aW9QUkN1NEJBX2YtOUpMSGxab3RaclJaS0NJYTVmZVdHeWl2RkpUZkE?oc=5",
       "confidence": "news",
       "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-28T23:19:13.404259+00:00"
     },
     {
@@ -1065,7 +1180,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaHRXWXpRNFJhRjJLdW05VHlUcldnMl94OVRWSlRNelZMbm50UVU3aXlpUm1Wa2Z1QkdGYXo5UWVxUm5TWnV3dC0zeTkyb09CNzBCcjQtRUhfYTdHTFJHS1prX0tyUng3Uzg4U29jUGFrMjktQkZ4bTJBcEdCN2FETkUwbDZsWUZEMnpjam92bjctV09PMHFtUmlLbExzY2lmNW1TUmx3?oc=5",
       "confidence": "news",
       "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-29T20:44:44.737069+00:00"
     },
     {
@@ -1134,7 +1249,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiTlh1dDJreWhJeTNIYW5mei1vRUJUMlZNbVBld2xHMkoyVGNfU2EycHVGbjRsa2JVQkRDZi1wc2JlUEdSZ1I2azNKc0QyOW1Dbmhqd2IwSU1aODRjOU1PM3JaWlJkUjZMZUNPLVA1cnRlS1JLVGc?oc=5",
       "confidence": "news",
       "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-30T23:40:09.973391+00:00"
     },
     {
@@ -1159,6 +1274,29 @@
       "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
       "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
       "first_seen_at": "2026-12-31T20:29:59.125081+00:00"
+    },
+    {
+      "key": "news:866ee0500bf2fa28",
+      "name": "IPO market to see another big year in 2027, bankers expect QIP momentum to sustain - Moneycontrol.com",
+      "symbol": "",
+      "type": "news",
+      "status": "reported",
+      "filing_type": "",
+      "date": "2026-12-28",
+      "date_label": null,
+      "exchange": "",
+      "region": "IN",
+      "region_label": "الهند",
+      "price": null,
+      "price_range": "",
+      "currency": "",
+      "shares": null,
+      "source": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMHdiVEV2eUNvZTBsNXY2REpnbXoyaTk4NkE3V0ZYWVo5S1JiRFNGak84bDVnMjVaU0pDSURQcUVhb2kwZGlKV3ZfQ0FwMm15WlNMZ1NBNjJteFZ0TmZCNk5ZVDhaMk9QWEt5TVRvLWM4YUMwcEZ4ckE5X1FRTTlRcEhYdGE2bXFjQzZjcjVTQUNKclN6cGdNaERNZUw4Nk15MnFBNVVMRVJHOUc1UFdOQm1TSVJyQ2ZWY19rTHQzN19vTVJlOVNGbEZuSTR1Y2pqRjVlLVZrSzJJd9IB3wFBVV95cUxPald4N1YzeTM0V1gwZXBJQm5pa2lTcXZrb0hMei03QWZ1SlhiTGRYS21sbG9Kb0ZiREFoaTVuUm4zN05xeElhU3RGVkN5Q0ZQOXloSHIzbGdCazU2TmdtdG5DWHdFbUJLTS1RZlNsek1jcUt4b0t4cHBOdGVFVlllc1phRGthZTEyM19LRkNrX1k2V3VWQnllMHE5eWJma",
+      "confidence": "news",
+      "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
+      "first_seen_at": "2027-01-01T20:49:25.851471+00:00"
     },
     {
       "key": "news:8953003973cdec4b",
@@ -1203,7 +1341,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTVRMOUlIZUVBa0ZYaTl3ZW5IRWdqUEZXdEx1VTZ6dGp4cFVXWVc4Wkg5b2JPeDdsV2JwUGVaSTBuWXVlX3RFUVpBXzNPSHYyTUlzYUNVV2wyRU1GdS1Oc2RnSm9udmtOOXVwUzF5ZS1sMzFYbDhBZlhQZVRQbG1sekpXVmVSb3JONjlESG8xZndkS3hUODlwTjFtODZZTDhxbmJyN0NzUHpFbS1FMDMxUW9R?oc=5",
       "confidence": "news",
       "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-29T20:44:44.737069+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-28T23:19:13.404259+00:00"
     },
     {
@@ -1228,6 +1366,29 @@
       "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
       "last_seen_at": "2026-12-27T18:27:00.647681+00:00",
       "first_seen_at": "2026-12-27T18:27:00.647681+00:00"
+    },
+    {
+      "key": "news:5612a39d66b4d47b",
+      "name": "Rs 11,400 crore in 3 years! How India's IPO boom minted a billion dollar fortune for investment bankers - The Economic Times",
+      "symbol": "",
+      "type": "news",
+      "status": "reported",
+      "filing_type": "",
+      "date": "2026-12-26",
+      "date_label": null,
+      "exchange": "",
+      "region": "IN",
+      "region_label": "الهند",
+      "price": null,
+      "price_range": "",
+      "currency": "",
+      "shares": null,
+      "source": "The Economic Times",
+      "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNZkpjU3hGd0hsQ01MT0FoQU9uZjd0eEU0by1fc1BENVdtZzkxOXdjWlRtNndQaGJnZ3gxbzdsdkpEaEhNVFBnT19BWVlCQy1qWjAwWG0xU2o2Z1VvdVJfRXJaZFhaUGlYd3JLRDFnaFUzR3ZzemFJS2xJOEFXNmc0TnVuR2prMzZrYml4eWN5azN4OVZLOTVvbkVPVDlGNkJPWWwwUmpzYVVRRk8yMWdGaU9lM2xQYy14NXlHU0hVVVNXVlNsTlF0eHBrNldFTlJYLU4tSEg0MXNDOV9UeTF4YUVMSl93M01OaXc2WDdacXZkYXNfUmE1QmNGRVVXOENXQnfSAYcCQVVfeXFMTlFkX3NtdXNOWjBFSVNDQV80Yl96RnRYcnNwQzI1dURWMmVKdXJYUmxXYzRUZGNkZFdLQ2ZRY2M3bHd3bHB5TS1uckhNaUFWZmpJZmgtd0V4WERTak0wYVB1M0UzTzBNelUwYlhqT1FicHo1a0lWY",
+      "confidence": "news",
+      "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
+      "first_seen_at": "2027-01-01T20:49:25.851471+00:00"
     },
     {
       "key": "news:bcbf77284287328e",
@@ -3020,7 +3181,7 @@
       "source_url": "https://live.euronext.com/en/products/equities/ipos",
       "confidence": "official",
       "note": "إدراج سابق بحسب صفحة Euronext؛ تحقق من رمز التداول وتوفره لدى الوسيط.",
-      "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-16T21:40:56.585955+00:00"
     },
     {
@@ -3043,7 +3204,7 @@
       "source_url": "https://live.euronext.com/en/products/equities/ipos",
       "confidence": "official",
       "note": "إدراج سابق بحسب صفحة Euronext؛ تحقق من رمز التداول وتوفره لدى الوسيط.",
-      "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-17T18:21:35.235213+00:00"
     },
     {
@@ -4814,7 +4975,7 @@
       "source_url": "https://live.euronext.com/en/products/equities/ipos",
       "confidence": "official",
       "note": "إدراج سابق بحسب صفحة Euronext؛ تحقق من رمز التداول وتوفره لدى الوسيط.",
-      "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-11T06:33:34.320460+00:00"
     },
     {
@@ -5320,7 +5481,7 @@
       "source_url": "https://live.euronext.com/en/products/equities/ipos",
       "confidence": "official",
       "note": "إدراج سابق بحسب صفحة Euronext؛ تحقق من رمز التداول وتوفره لدى الوسيط.",
-      "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-10T04:04:12.876317+00:00"
     },
     {
@@ -6194,7 +6355,7 @@
       "source_url": "https://live.euronext.com/en/products/equities/ipos",
       "confidence": "official",
       "note": "إدراج سابق بحسب صفحة Euronext؛ تحقق من رمز التداول وتوفره لدى الوسيط.",
-      "last_seen_at": "2026-12-31T20:29:59.125081+00:00",
+      "last_seen_at": "2027-01-01T20:49:25.851471+00:00",
       "first_seen_at": "2026-12-09T00:01:57.966662+00:00"
     },
     {
@@ -6863,167 +7024,6 @@
       "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
       "last_seen_at": "2026-12-10T04:04:12.876317+00:00",
       "first_seen_at": "2026-12-09T00:01:57.966662+00:00"
-    },
-    {
-      "key": "news:294952720ce29eee",
-      "name": "Hong Kong's Po Chai Yuen Wo TCM opens $8.73M cornerstone-backed IPO - Dealroom",
-      "symbol": "",
-      "type": "news",
-      "status": "reported",
-      "filing_type": "",
-      "date": "2026-12-08",
-      "date_label": null,
-      "exchange": "",
-      "region": "HK",
-      "region_label": "هونغ كونغ",
-      "price": null,
-      "price_range": "",
-      "currency": "",
-      "shares": null,
-      "source": "Dealroom",
-      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb2VtdmJaTW54a1JTYTdRMXBlbmJWc1o2ck5hTjM3YlhjVkc4VU8tT2kzeWNxM25UMFlCTkpvV2dwZGNidmQwNnVySGszN2YxcFhtb3Y5SGF1WUkxOWVXR3l1dTlNWDIwY21ET2c2VjJQQ0xMb1hIem9CeHN2OUpXbFVBbmdReVdldFdTMVU0a2hlXzNZNV9DLTR6V3lQcEFqTnc?oc=5",
-      "confidence": "news",
-      "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-09T00:01:57.966662+00:00",
-      "first_seen_at": "2026-12-09T00:01:57.966662+00:00"
-    },
-    {
-      "key": "news:52f8c1e7dd0a58a3",
-      "name": "Dubai IPO pipeline strong after DIP Holding listing, says DFM CEO - Khaleej Times",
-      "symbol": "",
-      "type": "news",
-      "status": "reported",
-      "filing_type": "",
-      "date": "2026-12-08",
-      "date_label": null,
-      "exchange": "",
-      "region": "AE",
-      "region_label": "الإمارات",
-      "price": null,
-      "price_range": "",
-      "currency": "",
-      "shares": null,
-      "source": "Khaleej Times",
-      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNGpBWWt2QWxjWTVTQ1U1bVFEdjY2MTdoaGZUTFdQZGpuSG1jcEZmcWp2dElsQWNzMG5jRkRPUjRKVzRKVDlFVVlFTURkSExvUF9heGhrVVpCWjRZM0xsb0xzWWhDNTZSZlhISzBQUjdFSUlIMjlRUF9mQV9rY0hLVVpTYlNHR3JiVTIzamJJLXNwaTBERDFVaWx4TzhpQVlLMC1nVdIBrAFBVV95cUxPdE04Mno4NXJEQ09oc1J6YjRVZkcwWWtQOXpsd0JTUlFlaHkxUk9PNjdKTGUwQzBnMUc1T1REZmVRd0YwdDJnNDVRbTJVdlAxV0ljYllrc3kxQlp0cTczLXE3NDBuNXBqX29BbzZNYi1IWERubGMyNWFKU2I2c3Rxenp1eUJ3akhlNDhZXzVDUjVweVpiVW40Ti1YbV9kY2I1bm4zSnJKb1FNV3pB?oc=5",
-      "confidence": "news",
-      "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-10T04:04:12.876317+00:00",
-      "first_seen_at": "2026-12-09T00:01:57.966662+00:00"
-    },
-    {
-      "key": "news:1a72442d03237350",
-      "name": "InCred Holdings raises Rs 445 crore from 18 anchor investors ahead of Rs 1,494-crore IPO - Moneycontrol.com",
-      "symbol": "",
-      "type": "news",
-      "status": "reported",
-      "filing_type": "",
-      "date": "2026-12-08",
-      "date_label": null,
-      "exchange": "",
-      "region": "AE",
-      "region_label": "الإمارات",
-      "price": null,
-      "price_range": "",
-      "currency": "",
-      "shares": null,
-      "source": "Moneycontrol.com",
-      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSFVPQnhGVzVNbGFWSWZyV1lFSlZNcUY5YmdCVDNYTXhSQUJpT1U4d3ZnVGtCT2pOMzdPSzRLMFpxaEJvYUstM2x5TWF3VmlJbFZKWUFscWZKZ2syMHptcm5tMkUxRjRBTE1CaHJsS1ducWtSendfbC1zZWt6ZTc3a0t6bnpoLUpJcl9vS2VjVkdfdGtSOTZTUDFxYUl1eWN0WHhIMzFMUWpNZlZuY1JiOEJqUE14UVFjaGUtQ1RveFhiY0wxTy1vbHpMQWU0Ujg1dzBESk4yUDdPelROSUhwZWpkONIB6AFBVV95cUxNNlVsdUE1MW5VbVM3WWExUGRDeE5ZZlItNkRPSnlJV3p0dGd3Z0Y1eHBfVG1EMFQ0NXRqZ21pdWFwQTZ0MDhZRkstMndfY0VjRlgtU016c050aUwwa1NpZWlXUDJCeVVzekZRSk5QaHRoRWFmeFl1ZFhhRlNSOWR5MDRqMXdJdS1EYVpycWwyYjRJQzF3a",
-      "confidence": "news",
-      "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-15T10:45:55.747750+00:00",
-      "first_seen_at": "2026-12-09T00:01:57.966662+00:00"
-    },
-    {
-      "key": "news:a5503312e309745a",
-      "name": "InCred raises Rs 445 crore from anchors ahead of IPO; BlackRock, ADIA among buyers - The Economic Times",
-      "symbol": "",
-      "type": "news",
-      "status": "reported",
-      "filing_type": "",
-      "date": "2026-12-08",
-      "date_label": null,
-      "exchange": "",
-      "region": "AE",
-      "region_label": "الإمارات",
-      "price": null,
-      "price_range": "",
-      "currency": "",
-      "shares": null,
-      "source": "The Economic Times",
-      "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNzU5ZXlGZ0M2Q0dERkJHN0hPWG1hQXRGcG5YcWd6Q19ZUF92eHdQNXdsdkRIckZ3bXFtc0Rrdm0zTnZQSWYxcExqQ0cwTmlXaVN0WkJTbUxNMVhnaXBIbVVJRjNTMHMxdUpmWG9rcFZ5bUtmMG9Ja0ZEVGdWLThrbG1vQzNDVFlmazZWakRMaHFxdVI5S2dMV1BLRy1Jci1idV9oZlBleU9QYlFncE92dzVuVmNyZGNhRDVSWDFNNVJXT1NxTVkzUXRJNnBhcFMxN0MySDJyblZsUkZWZU1MRml1eVlHdmc?oc=5",
-      "confidence": "news",
-      "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-15T10:45:55.747750+00:00",
-      "first_seen_at": "2026-12-09T00:01:57.966662+00:00"
-    },
-    {
-      "key": "news:57d1564696a7698a",
-      "name": "Youibot’s Hong Kong IPO: How Its Robots Entered Semiconductor Factories - TechNode",
-      "symbol": "",
-      "type": "news",
-      "status": "reported",
-      "filing_type": "",
-      "date": "2026-12-08",
-      "date_label": null,
-      "exchange": "",
-      "region": "HK",
-      "region_label": "هونغ كونغ",
-      "price": null,
-      "price_range": "",
-      "currency": "",
-      "shares": null,
-      "source": "TechNode",
-      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcXUyeWVVOXFSbkgzZTM2NTlkQWhIREE4XzFPSVlXY2hfcWktdTQ5eUxjbDJqcm9vWUFtWnAycnI0ODROQjJPTjFMLUpqZDdNaU5OSnQ4Y2lGdjM5RDd5V3Zsby14bElnY0tTUlVqbGJUQVFfUVV2UmgzMkZtZzlSMA?oc=5",
-      "confidence": "news",
-      "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-11T06:33:34.320460+00:00",
-      "first_seen_at": "2026-12-10T04:04:12.876317+00:00"
-    },
-    {
-      "key": "news:da7fc756f964da30",
-      "name": "IPO Capital Drives UAE Gains in the 2026 Cities of Finance Benchmark - Dubai Chronicle",
-      "symbol": "",
-      "type": "news",
-      "status": "reported",
-      "filing_type": "",
-      "date": "2026-12-08",
-      "date_label": null,
-      "exchange": "",
-      "region": "AE",
-      "region_label": "الإمارات",
-      "price": null,
-      "price_range": "",
-      "currency": "",
-      "shares": null,
-      "source": "Dubai Chronicle",
-      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdE9NS191SldUaGIxZEgtd3RyaGVPRktmVm5hLVdnNkRWLTNhanViNXRyV1RuVTJsVkplOWZPT25HLXp4N1otS1c4VUY0ZTQwcFh5aE9WTU1abkRiR0YwSlEzdDVFZXJlNDV0YmFmYnlqSVJScnFaX21hZm1paUhXZUlTVVBHNnpaQlN0a3VUSTBUTEVjcF9waWxtVW9RZzMtOHNmZDkxQnpRZ2tQalh1Uw?oc=5",
-      "confidence": "news",
-      "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-10T04:04:12.876317+00:00",
-      "first_seen_at": "2026-12-10T04:04:12.876317+00:00"
-    },
-    {
-      "key": "news:c4e15460d5cb9ee0",
-      "name": "UAE IPO window hinges on normalization, not peace, bankers say at DFM summit - EnterpriseAM",
-      "symbol": "",
-      "type": "news",
-      "status": "reported",
-      "filing_type": "",
-      "date": "2026-12-08",
-      "date_label": null,
-      "exchange": "",
-      "region": "AE",
-      "region_label": "الإمارات",
-      "price": null,
-      "price_range": "",
-      "currency": "",
-      "shares": null,
-      "source": "EnterpriseAM",
-      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUW43QWkyT0Ytc0p4UHE1TjhpYnBsdG1UX3dPVUpkVFpUMHh0aC1BWXlQR1hrM1k3cUhaOS0zNUJNb0hPTU5nbW1aaDdEb1V0eXREeDNJMDM5YUdrcmZqc1JhMVgzQXdUbndVaHpqcld5SElYcEd3U2x6MXdHMEFmN0FJNERXMzlnZWl5em8yci03SllJX2NiSTFoZ2VNYU9qYlFUdDhocThlWGlLYUZKYWZWckhfdw?oc=5",
-      "confidence": "news",
-      "note": "عنوان خبر عن اكتتاب محتمل في نطاق البحث. ليس تأكيد إدراج؛ تحقق من الشركة والجهة المنظمة.",
-      "last_seen_at": "2026-12-10T04:04:12.876317+00:00",
-      "first_seen_at": "2026-12-10T04:04:12.876317+00:00"
     }
   ],
   "alerts": [
@@ -8323,6 +8323,12 @@
     "news:92cb445c2454952f",
     "news:7124b0b1be89608c",
     "news:a812315e27165bbe",
-    "news:5990005cb517942c"
+    "news:5990005cb517942c",
+    "news:9119e583f67126fc",
+    "news:c000d36babb96638",
+    "news:6250ab25403d956e",
+    "news:753627dd0d5c6be9",
+    "news:866ee0500bf2fa28",
+    "news:5612a39d66b4d47b"
   ]
 }
